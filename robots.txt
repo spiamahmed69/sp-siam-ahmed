@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sp-siam-ahmed.netlify.app/sitemap.xml
